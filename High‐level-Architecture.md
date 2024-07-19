@@ -1,1 +1,0 @@
-![Architecture Diagram](static/RPMLS%20Architecture%20v1.drawio.svg)
